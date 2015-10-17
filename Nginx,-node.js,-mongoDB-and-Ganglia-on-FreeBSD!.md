@@ -1,0 +1,2 @@
+## Yes you read that right
+This will be a wiki dedicated to the process of migrating from Linux and MySQL to FreeBSD and mongoDB. Why? Just because I've had a few weeks of time to myself, I like BSD, and more than that I enjoy a good challenge. 
